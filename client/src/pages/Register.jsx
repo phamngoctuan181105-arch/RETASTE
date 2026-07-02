@@ -189,6 +189,31 @@ function Register() {
           >
             {loading ? "Đang xử lý..." : "Đăng ký"}
           </button>
+          <div className="mt-4">
+          <div className="relative flex py-2 items-center">
+            <div className="flex-grow border-t border-gray-300"></div>
+            <span className="flex-shrink mx-4 text-slate-400 text-xs">Hoặc đăng ký bằng</span>
+            <div className="flex-grow border-t border-gray-300"></div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-3 mt-3">
+            {/* Nút Google */}
+            <button type="button" className="flex items-center justify-center gap-2 w-full px-4 py-2 border border-slate-200 rounded-2xl bg-white text-xs font-medium text-slate-700 hover:bg-slate-50 transition-colors">
+              <svg className="w-4 h-4" viewBox="0 0 24 24">
+                <path fill="#EA4335" d="M12.24 10.285V13.4h6.86c-.277 1.56-1.602 4.585-6.86 4.585-4.54 0-8.24-3.765-8.24-8.4s3.7-8.4 8.24-8.4c2.58 0 4.307 1.095 5.298 2.045l2.465-2.37C18.435 1.21 15.62 0 12.24 0 5.58 0 0 5.37 0 12s5.58 12 12.24 12c6.96 0 11.57-4.89 11.57-11.79 0-.795-.085-1.4-.195-1.925H12.24z"/>
+              </svg>
+              <span>Google</span>
+            </button>
+
+            {/* Nút Facebook */}
+            <button type="button" className="flex items-center justify-center gap-2 w-full px-4 py-2 border border-slate-200 rounded-2xl bg-white text-xs font-medium text-slate-700 hover:bg-slate-50 transition-colors">
+              <svg className="w-4 h-4" fill="#1877F2" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+              <span>Facebook</span>
+            </button>
+          </div>
+        </div>
         </form>
 
         <p className="mt-6 text-center text-sm text-slate-500">
